@@ -1,0 +1,20 @@
+https://www.kaggle.com/datasets/busielmorley/worldcities-pop-lang-rank-sql-create-tbls
+
+
+1. Download sql file from Kaggle
+2. Download XAMPP application from Goggle
+3. Open XAMPP Start - Apache MySQL
+4. Run this URL in Browser - localhost/phpmyadmin/
+5. Inside phpMyAdmin 
+        Click on New
+        Database Name -  Same as file.sql name
+        Click on Create
+        New Database will created
+        Click on Database Name
+        Choose File
+        Choose the file from Device
+        Import/Go
+
+
+XAMPP Installation
+https://youtu.be/dUqMdM7Y5ak?si=q-kpAQaBryBavuNF
